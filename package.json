@@ -1,0 +1,26 @@
+{
+  "name": "agent-config-doctor",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js 18+ CLI & GitHub Action auditing Claude Code (.claude/settings.json), Cursor (.mdc), MCP (.mcp.json), AGENTS.md/CLAUDE.md bloat, SKILL.md triggers & .env/.gitignore hygiene.",
+  "type": "module",
+  "bin": {
+    "agent-config-doctor": "./bin/agent-doctor.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/doctor.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "claude-code",
+    "cursor",
+    "mcp",
+    "agents-md",
+    "skill-md",
+    "security",
+    "linter",
+    "zero-dependencies"
+  ],
+  "license": "MIT"
+}
